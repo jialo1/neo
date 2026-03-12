@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La nouvelle façon de gérer votre argent.</title>
+  <link rel="preload" as="image" href="https://cdn.prod.website-files.com/6815def90f0738b5f60ae36b/6816ffd4173ad8578dbf567e_Hero%20Section%20BG%20(1).png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="animations.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Hero (includes navbar) -->
+  <section id="hero" class="hero">
+  <div class="hero-inner">
+  <!-- Navbar - même alignement vertical que le hero content -->
+  <header class="navbar navbar-in-hero hero-navbar">
+    <nav class="navbar-container">
+      <a href="index.html" class="navbar-logo">
+        <div class="navbar-logo-icon">n</div>
+        <span class="navbar-logo-text">neo</span>
+      </a>
+      <ul class="navbar-menu">
+        <li><a href="index.html" class="active">Accueil</a></li>
+        <li><a href="a-propos.html">A propos</a></li>
+        <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+        <li><a href="tarifs.html">Tarifs</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="navbar-actions">
+        <button class="navbar-toggle" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="navbar-mobile">
+      <a href="index.html" class="active">Accueil</a>
+      <a href="a-propos.html">A propos</a>
+      <a href="fonctionnalites.html">Fonctionnalités</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+    <div class="hero-main">
+      <div class="hero-content">
+      <h1 class="animate-on-load animate-on-load-delay-1">Une plateforme financière moderne</h1>
+      <p class="hero-desc animate-on-load animate-on-load-delay-2">Téléchargez l'application et gérez vos finances en toute simplicité.</p>
+      <div class="hero-buttons animate-on-load animate-on-load-delay-3">
+        <a href="#download" class="btn btn-hero-cta">
+          <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Télécharger
+          <span class="btn-store-logos">
+            <img src="images/appstore.svg" alt="App Store" class="btn-store-icon">
+            <img src="images/playstore.svg" alt="Google Play" class="btn-store-icon">
+          </span>
+        </a>
+        <a href="#services" class="btn btn-hero-outline">
+          En savoir plus
+          <svg class="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+      <div class="hero-social-proof animate-on-load animate-on-load-delay-3">
+        <div class="hero-social-users">
+          <div class="hero-avatars">
+            <span class="hero-avatar">JD</span>
+            <span class="hero-avatar">MJ</span>
+            <span class="hero-avatar">AK</span>
+            <span class="hero-avatar">SL</span>
+            <span class="hero-avatar">WB</span>
+          </div>
+          <span class="hero-users-text"><strong>1,5M</strong> utilisateurs actifs</span>
+        </div>
+        <div class="hero-trusted">
+          <span class="hero-trusted-label">APPROUVÉ PAR</span>
+          <div class="hero-trusted-logos">
+            <img src="images/Ecobank.svg" alt="Ecobank" class="hero-trusted-logo">
+            <img src="images/bdk.png" alt="BDK" class="hero-trusted-logo">
+            <img src="images/Visa2.png" alt="Visa" class="hero-trusted-logo logo-visa">
+          </div>
+        </div>
+      </div>
+    </div>
+      <div class="hero-image animate-on-load animate-on-load-delay-2">
+        <img src="images/phone-home.png" alt="Application neo" class="hero-phone-img">
+      </div>
+    </div>
+  </div>
+  </section>
+
+  <!-- Nos services principaux -->
+  <section id="services" class="section features">
+    <div class="container">
+      <p class="section-label animate-on-scroll">Services</p>
+      <h2 class="section-title animate-on-scroll animate-stagger-1">Nos services principaux</h2>
+      <p class="section-desc animate-on-scroll">Des solutions complètes pour tous vos besoins financiers</p>
+      <div class="services-cards">
+        <div class="service-card-ui animate-on-scroll">
+          <h3>Paiements digitaux</h3>
+          <p>Paiements sécurisés et rapides pour les particuliers et les professionnels.</p>
+          <div class="service-mockup service-mockup-history">
+            <div class="mockup-header">
+              <span>Historique des transactions</span>
+              <span class="mockup-date">Janvier 2025</span>
+            </div>
+            <div class="mockup-transaction">
+              <span class="mockup-avatar">WJ</span>
+              <div class="mockup-tx-info">
+                <strong>William Jane</strong>
+                <small>Bank Tester, ***456</small>
+              </div>
+              <span class="mockup-amount up">+100 USD</span>
+            </div>
+            <div class="mockup-transaction">
+              <span class="mockup-avatar">JD</span>
+              <div class="mockup-tx-info">
+                <strong>John Doe</strong>
+                <small>Bank XYZ, ***456</small>
+              </div>
+              <span class="mockup-amount up">+200 USD</span>
+            </div>
+          </div>
+        </div>
+        <div class="service-card-ui animate-on-scroll">
+          <div class="service-mockup service-mockup-balance">
+            <span class="mockup-label">Votre solde</span>
+            <span class="mockup-balance">1558,00 XOF</span>
+            <span class="mockup-savings">Vous avez épargné 200 XOF ce mois</span>
+          </div>
+          <h3>Suivi du budget</h3>
+          <p>Des outils intelligents pour suivre et gérer vos dépenses facilement.</p>
+        </div>
+        <div class="service-card-ui animate-on-scroll">
+          <h3>Carte virtuelle</h3>
+          <p>Gérez votre carte Mikaty avec des options de paiement flexibles.</p>
+          <div class="service-mockup service-mockup-card">
+            <span class="mockup-card-brand">neo</span>
+            <span class="mockup-card-number">3827 4637 3103 7389</span>
+            <div class="mockup-card-footer">
+              <div>
+                <span class="mockup-card-label">Titulaire</span>
+                <span>John Doe</span>
+              </div>
+              <div>
+                <span class="mockup-card-label">Expiration</span>
+                <span>02/30</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nos fondations -->
+  <section id="about" class="section foundations">
+    <div class="container">
+      <p class="section-label animate-on-scroll">Fondations</p>
+      <h2 class="section-title animate-on-scroll animate-stagger-1">Vos finances, simplifiées</h2>
+      <p class="section-desc animate-on-scroll">Des fonctionnalités pensées pour vous offrir une gestion fluide, intuitive et complète de vos finances sans complexité inutile.</p>
+      <div class="foundations-grid">
+        <div class="foundation-card animate-on-scroll">
+          <h3>Sécurité avancée</h3>
+          <p>Chiffrement multicouche pour protéger vos données.</p>
+          <div class="foundation-mockup foundation-mockup-security">
+            <div class="mockup-profile">
+              <span class="mockup-avatar-lg">JD</span>
+              <div>
+                <strong>John Doe</strong>
+                <small>+221 77 123 45 67</small>
+              </div>
+            </div>
+            <div class="mockup-stats">
+              <div class="mockup-stat income"><span>✓</span> Revenus 10 567 XOF</div>
+              <div class="mockup-stat expense"><span>↑</span> Dépenses 4 978 XOF</div>
+            </div>
+            <div class="mockup-lock">🔒<span>****</span></div>
+          </div>
+        </div>
+        <div class="foundation-card animate-on-scroll">
+          <h3>Analyses en temps réel</h3>
+          <p>Obtenez des insights instantanés sur vos finances.</p>
+          <div class="foundation-mockup foundation-mockup-chart">
+            <div class="mockup-chart-header">
+              <span>Mensuel</span>
+            </div>
+            <div class="mockup-bars">
+              <div class="mockup-bar" style="height: 45%"></div>
+              <div class="mockup-bar" style="height: 60%"></div>
+              <div class="mockup-bar" style="height: 40%"></div>
+              <div class="mockup-bar" style="height: 75%"></div>
+              <div class="mockup-bar" style="height: 55%"></div>
+              <div class="mockup-bar mockup-bar-active" style="height: 90%"></div>
+            </div>
+            <div class="mockup-bar-labels">
+              <span>Jan</span><span>Fév</span><span>Mar</span><span>Avr</span><span>Mai</span><span>Juin</span>
+            </div>
+          </div>
+        </div>
+        <div class="foundation-card animate-on-scroll">
+          <h3>Accessibilité mondiale</h3>
+          <p>Gérez vos finances partout, à tout moment.</p>
+          <div class="foundation-mockup foundation-mockup-currencies">
+            <div class="mockup-currency">
+              <span class="mockup-flag">🇺🇸</span>
+              <div>
+                <strong>USD Dollar américain</strong>
+                <small>12 650 USD · 7 590 000 XOF</small>
+              </div>
+            </div>
+            <div class="mockup-currency">
+              <span class="mockup-flag">🇪🇺</span>
+              <div>
+                <strong>EUR Euro</strong>
+                <small>1 500 EUR · 980 000 XOF</small>
+              </div>
+            </div>
+            <div class="mockup-currency">
+              <span class="mockup-flag">🇬🇧</span>
+              <div>
+                <strong>XOF Franc CFA</strong>
+                <small>500 000 XOF</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="foundation-card animate-on-scroll">
+          <h3>Collaboration budgétaire</h3>
+          <p>Partagez et gérez les budgets en famille ou en équipe en temps réel.</p>
+          <div class="foundation-mockup foundation-mockup-transactions">
+            <div class="mockup-tx-row">
+              <span class="mockup-avatar-sm">OL</span>
+              <div>
+                <strong>Transfert vers Olivia</strong>
+                <small>Transaction réussie</small>
+              </div>
+              <div class="mockup-tx-right">
+                <span>100 XOF</span>
+                <small>22:22</small>
+              </div>
+            </div>
+            <div class="mockup-tx-row">
+              <span class="mockup-icon-sm">+</span>
+              <div>
+                <strong>Recharge E-Wallet</strong>
+                <small>Transaction réussie</small>
+              </div>
+              <div class="mockup-tx-right">
+                <span>500 XOF</span>
+                <small>Hier, 09:13</small>
+              </div>
+            </div>
+            <div class="mockup-tx-row">
+              <span class="mockup-avatar-sm">OL</span>
+              <div>
+                <strong>Transfert vers Olivia</strong>
+                <small>Transaction réussie</small>
+              </div>
+              <div class="mockup-tx-right">
+                <span>200 XOF</span>
+                <small>Hier, 09:13</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="foundation-card animate-on-scroll">
+          <h3>Alertes personnalisées</h3>
+          <p>Recevez des alertes pour les échéances, l'activité du compte et les limites de budget.</p>
+          <div class="foundation-mockup foundation-mockup-alerts">
+            <div class="mockup-bell">🔔</div>
+            <div class="mockup-schedule">
+              <strong>Paiements programmés</strong>
+              <div class="mockup-schedule-item">
+                <span class="mockup-schedule-icon income">↑</span>
+                <div>
+                  <strong>Salaire</strong>
+                  <small>Mensuel, le 25 · +200 000 XOF</small>
+                </div>
+              </div>
+              <div class="mockup-schedule-item">
+                <span class="mockup-schedule-icon expense">⚡</span>
+                <div>
+                  <strong>Facture électricité</strong>
+                  <small>Mensuel, le 1er · -30 000 XOF</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="foundation-card animate-on-scroll">
+          <h3>Services complets</h3>
+          <p>Paiements, transferts, recharges, factures. Une app pour tous vos besoins financiers.</p>
+          <div class="foundation-mockup foundation-mockup-services">
+            <div class="mockup-service-item">💳 Paiements</div>
+            <div class="mockup-service-item">↗ Transferts</div>
+            <div class="mockup-service-item">📄 Factures</div>
+            <div class="mockup-service-item">📱 Recharges</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- La finance moderne - Workflow -->
+  <section class="section workflow">
+    <div class="container workflow-grid">
+      <div class="workflow-left animate-on-scroll">
+        <span class="workflow-tag">Workflow</span>
+        <h2 class="workflow-title">Une façon plus intelligente de gérer votre argent</h2>
+        <p class="workflow-desc">Prenez le contrôle de vos finances avec une approche plus efficace de la gestion de l'argent. Découvrez des outils innovants, des conseils d'experts et des stratégies pratiques pour épargner, investir et dépenser intelligemment.</p>
+        <a href="#download" class="btn btn-white">Commencer maintenant</a>
+      </div>
+      <div class="workflow-steps-col animate-on-scroll">
+        <div class="workflow-step-item">
+          <div class="workflow-step-icon">✎</div>
+          <div class="workflow-step-content">
+            <h3>Inscription</h3>
+            <p>Créez votre compte en quelques minutes.</p>
+          </div>
+        </div>
+        <div class="workflow-step-item">
+          <div class="workflow-step-icon">🔗</div>
+          <div class="workflow-step-content">
+            <h3>Lier les comptes</h3>
+            <p>Connectez vos comptes financiers en toute sécurité.</p>
+          </div>
+        </div>
+        <div class="workflow-step-item">
+          <div class="workflow-step-icon">🔍</div>
+          <div class="workflow-step-content">
+            <h3>Analyser</h3>
+            <p>Accédez à des insights et analyses détaillés.</p>
+          </div>
+        </div>
+        <div class="workflow-step-item">
+          <div class="workflow-step-icon">💵</div>
+          <div class="workflow-step-content">
+            <h3>Transacter</h3>
+            <p>Envoyez ou recevez des paiements en toute simplicité.</p>
+          </div>
+        </div>
+        <div class="workflow-step-item">
+          <div class="workflow-step-icon">∞</div>
+          <div class="workflow-step-content">
+            <h3>Optimiser</h3>
+            <p>Utilisez nos outils pour améliorer vos décisions financières.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Transferts sans frontières -->
+  <section class="section section-transferts">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Les remittances</h2>
+      <p class="section-desc animate-on-scroll">Des transferts rapides, sûrs et transparents pour soutenir vos proches, où qu'ils soient avec les remittances.</p>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section testimonials">
+    <div class="container testimonials-layout">
+      <div class="testimonials-top">
+        <div class="testimonials-left animate-on-scroll">
+          <span class="testimonials-tag">Témoignages</span>
+          <h2 class="testimonials-title">Les utilisateurs partagent leur réussite avec <span class="gradient">neo</span></h2>
+        </div>
+        <div class="testimonial-slider animate-on-scroll">
+        <div class="testimonial active">
+          <p>"neo a révolutionné ma façon de gérer mes finances. Les analyses sont précises, je peux suivre chaque dépense facilement, et l'interface est très intuitive. Leurs outils m'ont donné un meilleur contrôle sur mon budget."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">AN</div>
+            <div>
+              <span>Awa Ndour</span>
+              <small>Consultante en communication</small>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial">
+          <p>"Je gère mes paiements et mes dépenses pro en un seul endroit. Plus besoin de jongler entre plusieurs apps, ça change clairement mon quotidien."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MD</div>
+            <div>
+              <span>Mamadou Dia</span>
+              <small>Fondateur • FOODUP</small>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-nav">
+          <button class="testimonial-prev" aria-label="Précédent">←</button>
+          <button class="testimonial-next" aria-label="Suivant">→</button>
+        </div>
+        </div>
+      </div>
+      <div class="testimonials-stats animate-on-scroll">
+        <div class="testimonial-stat">
+          <span class="stat-value">99%</span>
+          <span class="stat-label">Taux de réussite des transactions</span>
+        </div>
+        <div class="testimonial-stat">
+          <span class="stat-value">12 000 XOF+</span>
+          <span class="stat-label">Épargnes moyennes des utilisateurs</span>
+        </div>
+        <div class="testimonial-stat">
+          <span class="stat-value">85%</span>
+          <span class="stat-label">Croissance financière améliorée</span>
+        </div>
+        <div class="testimonial-stat">
+          <span class="stat-value">50K+</span>
+          <span class="stat-label">Utilisateurs actifs dans le monde</span>
+        </div>
+      </div>
+      <div class="partners-section">
+        <div class="partners-marquee">
+          <div class="partners-track">
+            <img src="images/bdk2.svg" alt="BDK" class="partner-logo">
+            <img src="images/Visa2.png" alt="Visa" class="partner-logo logo-visa">
+            <img src="images/Ecobank2.png" alt="Ecobank" class="partner-logo">
+            <img src="images/verestro.svg" alt="Verestro" class="partner-logo">
+            <img src="images/lam.png" alt="LAM" class="partner-logo">
+            <img src="images/bdk2.svg" alt="BDK" class="partner-logo">
+            <img src="images/Visa2.png" alt="Visa" class="partner-logo logo-visa">
+            <img src="images/Ecobank2.png" alt="Ecobank" class="partner-logo">
+            <img src="images/verestro.svg" alt="Verestro" class="partner-logo">
+            <img src="images/lam.png" alt="LAM" class="partner-logo">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing-section" class="section pricing">
+    <div class="container">
+      <p class="section-label animate-on-scroll">Tarifs</p>
+      <h2 class="section-title animate-on-scroll animate-stagger-1">Choisissez l'expérience qui vous correspond</h2>
+      <div class="pricing-grid pricing-grid-3">
+        <div class="pricing-card animate-on-scroll" data-period="monthly">
+          <h3>Starter</h3>
+          <div class="price"><span>0</span><small>/mois</small></div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Jusqu'à 5 comptes</li>
+            <li><span class="check">✓</span> Analyses et rapports de base</li>
+            <li><span class="check">✓</span> Transactions en ligne sécurisées</li>
+            <li><span class="check">✓</span> Support client standard</li>
+          </ul>
+          <a href="#download" class="btn btn-outline full">Commencer</a>
+        </div>
+        <div class="pricing-card popular animate-on-scroll" data-period="monthly">
+          <h3>Professional</h3>
+          <div class="price"><span>0</span><small>/mois</small></div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Jusqu'à 20 comptes</li>
+            <li><span class="check">✓</span> Analyses et insights avancés</li>
+            <li><span class="check">✓</span> Transactions internationales</li>
+            <li><span class="check">✓</span> Support client prioritaire</li>
+          </ul>
+          <a href="#download" class="btn btn-primary full">Commencer</a>
+        </div>
+        <div class="pricing-card animate-on-scroll" data-period="monthly">
+          <h3>Enterprise</h3>
+          <div class="price"><span>0</span><small>/mois</small></div>
+          <ul class="pricing-features">
+            <li><span class="check">✓</span> Comptes illimités</li>
+            <li><span class="check">✓</span> Outils d'analyse personnalisés</li>
+            <li><span class="check">✓</span> Accès API et intégrations</li>
+            <li><span class="check">✓</span> Gestionnaire de compte dédié</li>
+          </ul>
+          <a href="#download" class="btn btn-outline full">Commencer</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section faq-section">
+    <div class="container">
+      <p class="section-label animate-on-scroll">FAQ</p>
+      <h2 class="section-title animate-on-scroll animate-stagger-1">Vos questions, nos réponses</h2>
+      <div class="faq-grid">
+        <div class="faq-column animate-on-scroll">
+          <div class="faq-block">
+            <h4>Neo est-il sécurisé ?</h4>
+            <p>Nous utilisons un chiffrement de pointe pour protéger vos données et vos transactions.</p>
+          </div>
+          <div class="faq-block">
+            <h4>Neo supporte-t-il les transactions internationales ?</h4>
+            <p>Oui, Neo supporte les transferts et paiements internationaux vers de nombreux pays.</p>
+          </div>
+          <div class="faq-block">
+            <h4>Y a-t-il des frais cachés ?</h4>
+            <p>Non, nous croyons en une tarification transparente. Tous les frais sont clairement indiqués dans les détails de votre offre.</p>
+          </div>
+        </div>
+        <div class="faq-column animate-on-scroll">
+          <div class="faq-block">
+            <h4>Puis-je annuler mon abonnement à tout moment ?</h4>
+            <p>Oui, vous pouvez annuler votre abonnement à tout moment sans pénalité.</p>
+          </div>
+          <div class="faq-block">
+            <h4>Comment obtenir un devis ?</h4>
+            <p>Contactez-nous via notre formulaire de contact ou appelez-nous pour discuter de vos besoins et recevoir un devis personnalisé.</p>
+          </div>
+          <div class="faq-block">
+            <h4>Neo convient-il aux particuliers et aux PME ?</h4>
+            <p>Absolument ! Neo est conçu pour accompagner tous les profils, des particuliers aux grandes entreprises.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download -->
+  <section id="download" class="section cta">
+    <div class="container">
+      <div class="cta-box animate-on-scroll" style="background: url('https://cdn.prod.website-files.com/6815def90f0738b5f60ae36b/6816fdb316bb926081ff26ab_BG%20CTA%20(2).png') 50% / cover, linear-gradient(50deg, #46208f, #736196);">
+        <h2 class="section-title light animate-on-scroll animate-stagger-1">Scannez le code QR pour télécharger l'application</h2>
+        <p class="section-desc light">Disponible sur iOS et Android pour un accès fluide à tout moment.</p>
+        <div class="download-buttons">
+          <a href="#" class="btn btn-white">App Store</a>
+          <a href="#" class="btn btn-white">Google Play</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <span class="footer-logo-icon">n</span>
+            <span class="footer-logo-text">neo</span>
+          </a>
+        </div>
+        <div class="footer-links">
+          <h4>Entreprise</h4>
+          <a href="a-propos.html">A propos</a>
+          <a href="#">Blog</a>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <a href="#">Centre d'aide</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Légal</h4>
+          <a href="#">Politique de confidentialité</a>
+          <a href="#">Conditions d'utilisation</a>
+          <a href="#">Documentation</a>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Restez informé</h4>
+          <p>Recevez les dernières actualités et mises à jour directement dans votre boîte mail.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Votre email" required>
+            <button type="submit" class="btn btn-primary">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Mikaty. Tous droits réservés.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

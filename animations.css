@@ -1,0 +1,235 @@
+/* ============================================
+   Animations & Transitions - Style Paynext
+   ============================================ */
+
+/* Variables pour les durées */
+:root {
+  --transition-fast: 0.2s;
+  --transition-normal: 0.3s;
+  --transition-slow: 0.5s;
+  --ease-out: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-in-out: cubic-bezier(0.645, 0.045, 0.355, 1);
+}
+
+/* ========== KEYFRAMES ========== */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* ========== ÉLÉMENTS ANIMÉS AU CHARGEMENT ========== */
+
+.animate-on-load {
+  opacity: 0;
+  animation: fadeInUp 0.8s var(--ease-out) forwards;
+}
+
+.hero-image.animate-on-load {
+  animation: fadeInRight 1s var(--ease-out) forwards;
+}
+
+.animate-on-load-delay-1 { animation-delay: 0.1s; }
+.animate-on-load-delay-2 { animation-delay: 0.2s; }
+.animate-on-load-delay-3 { animation-delay: 0.3s; }
+.animate-on-load-delay-4 { animation-delay: 0.4s; }
+.animate-on-load-delay-5 { animation-delay: 0.5s; }
+.animate-on-load-delay-6 { animation-delay: 0.6s; }
+
+/* ========== ANIMATIONS AU SCROLL (via JS) ========== */
+
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+
+.animate-on-scroll.animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.animate-on-scroll-left {
+  opacity: 0;
+  transform: translateX(-40px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+
+.animate-on-scroll-left.animated {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.animate-on-scroll-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+}
+
+.animate-on-scroll-right.animated {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.animate-on-scroll-scale {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+}
+
+.animate-on-scroll-scale.animated {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Stagger pour les grilles */
+.animate-stagger-1 { transition-delay: 0.1s; }
+.animate-stagger-2 { transition-delay: 0.2s; }
+.animate-stagger-3 { transition-delay: 0.3s; }
+.animate-stagger-4 { transition-delay: 0.4s; }
+.animate-stagger-5 { transition-delay: 0.5s; }
+
+/* ========== TRANSITIONS GLOBALES ========== */
+
+a, button, .btn {
+  transition: all var(--transition-normal) var(--ease-out);
+}
+
+.service-card,
+.feature-card,
+.blog-card,
+.pricing-card,
+.testimonial {
+  transition: transform var(--transition-normal) var(--ease-out),
+              box-shadow var(--transition-normal) var(--ease-out),
+              border-color var(--transition-normal);
+}
+
+/* Hover avec léger lift */
+.service-card:hover,
+.feature-card:hover,
+.blog-card:hover {
+  transform: translateY(-6px);
+}
+
+.pricing-card:hover:not(.popular) {
+  transform: translateY(-4px);
+}
+
+.pricing-card.popular:hover {
+  transform: scale(1.05) translateY(-4px);
+}
+
+/* Transition douce pour le toggle pricing */
+.pricing-card {
+  transition: opacity 0.3s var(--ease-out), transform 0.3s var(--ease-out);
+}
+
+/* ========== CARTES FLOTTANTES ========== */
+
+.floating-card-1 {
+  animation: float 4s ease-in-out infinite;
+}
+
+.floating-card-2 {
+  animation: float 5s ease-in-out infinite 1.5s;
+}
+
+/* ========== TESTIMONIAL SLIDER ========== */
+
+.testimonial {
+  transition: opacity 0.5s var(--ease-in-out);
+}
+
+/* ========== PRICING TOGGLE ========== */
+
+.toggle-switch .toggle-dot {
+  transition: transform 0.3s var(--ease-out);
+}
+
+.toggle-switch {
+  transition: background-color 0.3s var(--ease-out);
+}
+
+/* ========== NAVBAR ========== */
+
+.navbar {
+  transition: background 0.3s var(--ease-out), box-shadow 0.3s var(--ease-out);
+}
+
+.navbar-menu a {
+  transition: all var(--transition-fast) var(--ease-out);
+}
+
+/* Menu mobile */
+.navbar-mobile a {
+  transition: color var(--transition-fast) var(--ease-out);
+}
+
+/* ========== BOUTONS ========== */
+
+.btn-primary:hover,
+.btn-white:hover,
+.btn-outline:hover,
+.btn-nav-cta:hover {
+  transition: all var(--transition-normal) var(--ease-out);
+}

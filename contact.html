@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | La nouvelle façon de gérer votre argent.</title>
+  <link rel="preload" as="image" href="https://cdn.prod.website-files.com/6815def90f0738b5f60ae36b/6816ffd4173ad8578dbf567e_Hero%20Section%20BG%20(1).png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="animations.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar navbar-solid">
+    <nav class="navbar-container">
+      <a href="index.html" class="navbar-logo">
+        <div class="navbar-logo-icon">n</div>
+        <span class="navbar-logo-text">neo</span>
+      </a>
+      <ul class="navbar-menu">
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="a-propos.html">A propos</a></li>
+        <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+        <li><a href="tarifs.html">Tarifs</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="navbar-actions">
+        <button class="navbar-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </nav>
+    <div class="navbar-mobile">
+      <a href="index.html">Accueil</a>
+      <a href="a-propos.html">A propos</a>
+      <a href="fonctionnalites.html">Fonctionnalités</a>
+      <a href="tarifs.html">Tarifs</a>
+      <a href="contact.html" class="active">Contact</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero contact -->
+    <section class="contact-hero">
+      <div class="contact-hero-inner">
+        <div class="container">
+          <p class="section-label light">Prenez contact</p>
+          <h1 class="section-title light">Nous serions ravis de vous entendre</h1>
+          <p class="section-desc light">Posez-nous vos questions, partagez vos retours ou contactez-nous pour des partenariats.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact main: infos + formulaire + map -->
+    <section class="section contact-main">
+      <div class="container">
+        <h2 class="contact-main-title animate-on-scroll">Des questions ? Nous sommes là pour vous aider !</h2>
+        <div class="contact-layout">
+          <div class="contact-left animate-on-scroll">
+            <div class="contact-cards">
+              <div class="contact-card">
+                <h4>Email</h4>
+                <a href="mailto:info@mikaty.com">info@mikaty.com</a>
+              </div>
+              <div class="contact-card">
+                <h4>Appelez-nous</h4>
+                <a href="tel:+221786056288">+221 78 605 62 88</a>
+              </div>
+              <div class="contact-card">
+                <h4>Adresse</h4>
+                <p>123 Avenue de la République, Dakar, Sénégal</p>
+              </div>
+              <div class="contact-card contact-card-social">
+                <h4>Suivez-nous</h4>
+                <div class="contact-social">
+                  <a href="#" aria-label="Twitter">𝕏</a>
+                  <a href="#" aria-label="Facebook">f</a>
+                  <a href="#" aria-label="Instagram">📷</a>
+                  <a href="#" aria-label="LinkedIn">in</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-map">
+              <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-17.52%2C14.68%2C-17.42%2C14.76&layer=mapnik" width="100%" height="100%" style="border:0; border-radius: 12px;" loading="lazy" title="Carte - Dakar"></iframe>
+            </div>
+          </div>
+          <div class="contact-right animate-on-scroll">
+            <form class="contact-form" id="contactForm">
+              <div class="contact-form-message success" id="formSuccess" aria-live="polite">Merci ! Votre message a bien été envoyé.</div>
+              <div class="contact-form-message error" id="formError" aria-live="polite">Une erreur s'est produite. Veuillez réessayer.</div>
+              <label for="contactName">Nom</label>
+              <input type="text" id="contactName" name="name" required>
+              <label for="contactEmail">Adresse email</label>
+              <input type="email" id="contactEmail" name="email" required>
+              <label for="contactPhone">Téléphone (optionnel)</label>
+              <input type="tel" id="contactPhone" name="phone">
+              <label for="contactSubject">Sujet</label>
+              <input type="text" id="contactSubject" name="subject" required>
+              <label for="contactMessage">Message</label>
+              <textarea id="contactMessage" name="message" required></textarea>
+              <button type="submit" class="btn btn-primary">Envoyer</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section faq-section">
+      <div class="container">
+        <p class="section-label animate-on-scroll">FAQ</p>
+        <h2 class="section-title animate-on-scroll animate-stagger-1">Vos questions, nos réponses</h2>
+        <div class="faq-grid">
+          <div class="faq-column animate-on-scroll">
+            <div class="faq-block">
+              <h4>Neo est-il sécurisé ?</h4>
+              <p>Nous utilisons un chiffrement de pointe pour protéger vos données et vos transactions.</p>
+            </div>
+            <div class="faq-block">
+              <h4>Neo supporte-t-il les transactions internationales ?</h4>
+              <p>Oui, Neo supporte les transferts et paiements internationaux vers de nombreux pays.</p>
+            </div>
+            <div class="faq-block">
+              <h4>Y a-t-il des frais cachés ?</h4>
+              <p>Non, nous croyons en une tarification transparente. Tous les frais sont clairement indiqués dans les détails de votre offre.</p>
+            </div>
+          </div>
+          <div class="faq-column animate-on-scroll">
+            <div class="faq-block">
+              <h4>Puis-je annuler mon abonnement à tout moment ?</h4>
+              <p>Oui, vous pouvez annuler votre abonnement à tout moment sans pénalité.</p>
+            </div>
+            <div class="faq-block">
+              <h4>Comment obtenir un devis ?</h4>
+              <p>Contactez-nous via notre formulaire de contact ou appelez-nous pour discuter de vos besoins et recevoir un devis personnalisé.</p>
+            </div>
+            <div class="faq-block">
+              <h4>Neo convient-il aux particuliers et aux PME ?</h4>
+              <p>Absolument ! Neo est conçu pour accompagner tous les profils, des particuliers aux grandes entreprises.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta cta-contact">
+      <div class="container">
+        <div class="cta-box animate-on-scroll" style="background: url('https://cdn.prod.website-files.com/6815def90f0738b5f60ae36b/6816fdb316bb926081ff26ab_BG%20CTA%20(2).png') 50% / cover, linear-gradient(50deg, #46208f, #736196);">
+          <h2 class="section-title light animate-on-scroll animate-stagger-1">Redéfinissons la finance ensemble</h2>
+          <p class="section-desc light">Connectez-vous à nous pour démarrer votre parcours financier dès aujourd'hui.</p>
+          <a href="#contactForm" class="btn btn-white">Nous contacter</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <span class="footer-logo-icon">n</span>
+            <span class="footer-logo-text">neo</span>
+          </a>
+        </div>
+        <div class="footer-links">
+          <h4>Entreprise</h4>
+          <a href="a-propos.html">A propos</a>
+          <a href="#">Blog</a>
+        </div>
+        <div class="footer-links">
+          <h4>Support</h4>
+          <a href="#">Centre d'aide</a>
+          <a href="index.html#faq">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Légal</h4>
+          <a href="#">Politique de confidentialité</a>
+          <a href="#">Conditions d'utilisation</a>
+          <a href="#">Documentation</a>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Restez informé</h4>
+          <p>Recevez les dernières actualités et mises à jour directement dans votre boîte mail.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Votre email" required>
+            <button type="submit" class="btn btn-primary">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Mikaty. Tous droits réservés.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Contact form handling
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      var success = document.getElementById('formSuccess');
+      var error = document.getElementById('formError');
+      success.classList.remove('visible');
+      error.classList.remove('visible');
+      // Simulate submission (replace with real API call)
+      setTimeout(function() {
+        success.classList.add('visible');
+        document.getElementById('contactForm').reset();
+        setTimeout(function() { success.classList.remove('visible'); }, 5000);
+      }, 500);
+    });
+  </script>
+</body>
+</html>
