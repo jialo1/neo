@@ -233,3 +233,49 @@ a, button, .btn {
 .btn-nav-cta:hover {
   transition: all var(--transition-normal) var(--ease-out);
 }
+
+/* ========== ACCESSIBILITÉ : REDUCED MOTION ========== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .animate-on-load,
+  .animate-on-scroll,
+  .animate-on-scroll-left,
+  .animate-on-scroll-right,
+  .animate-on-scroll-scale {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .animate-on-scroll.animated,
+  .animate-on-scroll-left.animated,
+  .animate-on-scroll-right.animated,
+  .animate-on-scroll-scale.animated {
+    opacity: 1;
+    transform: none;
+  }
+
+  .hero-phone-img,
+  .floating-card-1,
+  .floating-card-2 {
+    animation: none !important;
+  }
+
+  .partners-track {
+    animation: none !important;
+  }
+
+  #progress-bar {
+    transition: none !important;
+  }
+}

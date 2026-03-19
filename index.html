@@ -12,6 +12,9 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
+  <a href="#services" class="skip-link">Aller au contenu principal</a>
+  <div id="progress-bar" role="progressbar" aria-label="Progression de la page"></div>
+
   <!-- Hero (includes navbar) -->
   <section id="hero" class="hero">
   <div class="hero-inner">
@@ -30,14 +33,14 @@
         <li><a href="contact.html">Contact</a></li>
       </ul>
       <div class="navbar-actions">
-        <button class="navbar-toggle" aria-label="Menu">
+        <button class="navbar-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
           <span></span>
           <span></span>
           <span></span>
         </button>
       </div>
     </nav>
-    <div class="navbar-mobile">
+    <div class="navbar-mobile" id="mobile-menu" role="navigation" aria-label="Menu mobile">
       <a href="index.html" class="active">Accueil</a>
       <a href="a-propos.html">A propos</a>
       <a href="fonctionnalites.html">Fonctionnalités</a>
@@ -78,9 +81,9 @@
         <div class="hero-trusted">
           <span class="hero-trusted-label">APPROUVÉ PAR</span>
           <div class="hero-trusted-logos">
-            <img src="images/Ecobank.svg" alt="Ecobank" class="hero-trusted-logo">
-            <img src="images/bdk.png" alt="BDK" class="hero-trusted-logo">
-            <img src="images/Visa2.png" alt="Visa" class="hero-trusted-logo logo-visa">
+            <img src="images/Ecobank.svg" alt="Ecobank" class="hero-trusted-logo" loading="lazy">
+            <img src="images/bdk.svg" alt="BDK" class="hero-trusted-logo" loading="lazy">
+            <img src="images/Visa2.png" alt="Visa" class="hero-trusted-logo logo-visa" loading="lazy">
           </div>
         </div>
       </div>
@@ -399,35 +402,35 @@
       </div>
       <div class="testimonials-stats animate-on-scroll">
         <div class="testimonial-stat">
-          <span class="stat-value">99%</span>
+          <span class="stat-value" data-count="99" data-suffix="%">99%</span>
           <span class="stat-label">Taux de réussite des transactions</span>
         </div>
         <div class="testimonial-stat">
-          <span class="stat-value">12 000 XOF+</span>
+          <span class="stat-value" data-count="12" data-suffix="K XOF+">12K XOF+</span>
           <span class="stat-label">Épargnes moyennes des utilisateurs</span>
         </div>
         <div class="testimonial-stat">
-          <span class="stat-value">85%</span>
+          <span class="stat-value" data-count="85" data-suffix="%">85%</span>
           <span class="stat-label">Croissance financière améliorée</span>
         </div>
         <div class="testimonial-stat">
-          <span class="stat-value">50K+</span>
+          <span class="stat-value" data-count="50" data-suffix="K+">50K+</span>
           <span class="stat-label">Utilisateurs actifs dans le monde</span>
         </div>
       </div>
       <div class="partners-section">
         <div class="partners-marquee">
           <div class="partners-track">
-            <img src="images/bdk2.svg" alt="BDK" class="partner-logo">
-            <img src="images/Visa2.png" alt="Visa" class="partner-logo logo-visa">
-            <img src="images/Ecobank2.png" alt="Ecobank" class="partner-logo">
-            <img src="images/verestro.svg" alt="Verestro" class="partner-logo">
-            <img src="images/lam.png" alt="LAM" class="partner-logo">
-            <img src="images/bdk2.svg" alt="BDK" class="partner-logo">
-            <img src="images/Visa2.png" alt="Visa" class="partner-logo logo-visa">
-            <img src="images/Ecobank2.png" alt="Ecobank" class="partner-logo">
-            <img src="images/verestro.svg" alt="Verestro" class="partner-logo">
-            <img src="images/lam.png" alt="LAM" class="partner-logo">
+            <img src="images/bdk2.svg" alt="BDK" class="partner-logo" loading="lazy">
+            <img src="images/Visa2.png" alt="Visa" class="partner-logo logo-visa" loading="lazy">
+            <img src="images/Ecobank2.png" alt="Ecobank" class="partner-logo" loading="lazy">
+            <img src="images/verestro.svg" alt="Verestro" class="partner-logo" loading="lazy">
+            <img src="images/lam.png" alt="LAM" class="partner-logo" loading="lazy">
+            <img src="images/bdk2.svg" alt="BDK" class="partner-logo" aria-hidden="true" loading="lazy">
+            <img src="images/Visa2.png" alt="" class="partner-logo logo-visa" aria-hidden="true" loading="lazy">
+            <img src="images/Ecobank2.png" alt="" class="partner-logo" aria-hidden="true" loading="lazy">
+            <img src="images/verestro.svg" alt="" class="partner-logo" aria-hidden="true" loading="lazy">
+            <img src="images/lam.png" alt="" class="partner-logo" aria-hidden="true" loading="lazy">
           </div>
         </div>
       </div>
@@ -578,6 +581,10 @@
       </div>
     </div>
   </footer>
+
+  <button id="back-to-top" aria-label="Retour en haut de page">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
 
   <script src="script.js"></script>
 </body>
